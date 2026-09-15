@@ -104,7 +104,7 @@ Aplicação web responsiva e portfólio visual moderno.
 - Implementação de regras de negócio complexas no servidor
 - Versionamento de código com Git/GitHub em ambiente ágil e colaborativo
 
-**Freelancer Fiverr - Desenvolvedora Web - Wordpress ** *ATUAL*
+*Freelancer Fiverr - Desenvolvedora Web - Wordpress ** *ATUAL*
 ---
 
 ## 🎓 Formação
