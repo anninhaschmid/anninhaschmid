@@ -1,8 +1,8 @@
 <h1 align="center">Anna Schmidt 👩‍💻</h1>
 
 <p align="center">
-  <strong>Desenvolvedora Full Stack Web· Foco em Back-End</strong><br/>
-  <em>Node.js · Java · JavaScript · Python · HTML · CSS · React · Next.js</em>
+  <strong>Desenvolvedora Web· Foco em Banco de Dados e Front-End</strong><br/>
+  <em>Node.js · JavaScript · Python · HTML · CSS · SQL · Next.js</em>
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
 
 Estudante de **Ciência da Computação** com experiência prática no desenvolvimento de aplicações web e APIs. Focada em **Back-End**, com sólidos conhecimentos em lógica de programação, estruturação de sistemas e integração com interfaces front-end.
 
-- 💼 Atuação como Dev Full Stack com foco em Back-End
+- 💼 Atuação como Freelancer Web na Fiverr 
 - 🎯 Objetivo: estágio ou vaga Júnior em Desenvolvimento Back-End
 - 🧪 Experiência com metodologias ágeis e colaboração em equipes multidisciplinares
 - 🌱 Em constante evolução: novas tecnologias, padrões e melhores práticas
@@ -51,11 +51,10 @@ Estudante de **Ciência da Computação** com experiência prática no desenvolv
 **Front-End**
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
+
 
 **Ferramentas**
 
@@ -98,7 +97,7 @@ Aplicação web responsiva e portfólio visual moderno.
 
 ## 💼 Experiência Profissional
 
-**Desenvolvedora Back-End — Softex Pernambuco** *(Mai/2024 – Mai/2025)*
+**Desenvolvedora Back-End — Aponti (Softex) ** *(Mai/2025 – out/2025)*
 
 - Desenvolvimento de aplicações web e suporte à integração com interfaces mobile/front-end
 - Criação e manutenção de APIs REST para consumo de dados
@@ -109,7 +108,7 @@ Aplicação web responsiva e portfólio visual moderno.
 
 ## 🎓 Formação
 
-**Bacharelado em Ciência da Computação** — UNP, Universidade Potiguar *(2024 – 2028, em andamento)*
+**Bacharelado em Ciência da Computação** — UNP, Universidade Potiguar *(2024 – 2027, em andamento)*
 
 ---
 
@@ -118,7 +117,7 @@ Aplicação web responsiva e portfólio visual moderno.
 - 📧 [annamcshmidt@gmail.com](mailto:annamcshmidt@gmail.com)
 - 📱 (84) 99449-8000
 - 💼 [linkedin.com/in/anna-schmidt-790b812b3](https://linkedin.com/in/anna-schmidt-790b812b3)
-- 🌐 [anninhaschmid.github.io](https://anninhaschmid.github.io/)
+- 🌐 [anninhaschmid.github.io](https://anninhaschmid.vercel.app/)
 
 ---
 
