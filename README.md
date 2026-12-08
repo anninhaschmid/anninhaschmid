@@ -23,7 +23,7 @@
 
 Estudante de **Ciência da Computação** 7 período com experiência prática no desenvolvimento de aplicações web e APIs. Focada em **Front-End**, com conhecimentos em HTML, CSS, SQL, REACT, JAVASCRIPT, estruturação de sistemas.
 
-- 💼 Atuação como Freelancer Web na Fiverr 
+- 💼 Atuação como Freelancer Web  
 - 🎯 Objetivo: estágio ou vaga Júnior em Desenvolvimento Back-End
 - 🧪 Experiência com metodologias ágeis e colaboração em equipes multidisciplinares
 - 🌱 Em constante evolução: novas tecnologias, padrões e melhores práticas
