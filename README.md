@@ -116,7 +116,6 @@ Aplicação web responsiva e portfólio visual moderno.
 ## 📫 Contato
 
 - 📧 [annamcshmidt@gmail.com](mailto:annamcshmidt@gmail.com)
-- 📱 (84) 99449-8000
 - 💼 [linkedin.com/in/anna-schmidt-790b812b3](https://linkedin.com/in/anna-schmidt-790b812b3)
 - 🌐 (https://anninhaschmid.vercel.app/)
 
