@@ -84,7 +84,7 @@ Página de destino elegante para e-commerce de joias, com design refinado e foco
 ### 🌐 Portfólio Pessoal
 Site com descrição de projetos, habilidades e especificações técnicas.
 
-🔗 [anninhaschmid.github.io](https://anninhaschmid.github.io/) · **HTML · CSS · JavaScript**
+🔗 [https://anninhaschmid.vercel.app/) · **HTML · CSS · JavaScript**
 
 ---
 
