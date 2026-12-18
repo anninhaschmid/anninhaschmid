@@ -1,7 +1,7 @@
 <h1 align="center">Anna Schmidt 👩‍💻</h1>
 
 <p align="center">
-  <strong>Engenheira de Software· </strong><br/>
+  <strong>Engenheira de Software </strong><br/>
   <em>Node.js · JavaScript · Python · HTML · CSS · SQL · Next.js · React</em>
 </p>
 
