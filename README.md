@@ -1,8 +1,8 @@
 <h1 align="center">Anna Schmidt 👩‍💻</h1>
 
 <p align="center">
-  <strong>Desenvolvedora Web· Foco em Banco de Dados e Front-End</strong><br/>
-  <em>Node.js · JavaScript · Python · HTML · CSS · SQL · Next.js</em>
+  <strong>Engenheira de Software· </strong><br/>
+  <em>Node.js · JavaScript · Python · HTML · CSS · SQL · Next.js · React</em>
 </p>
 
 <p align="center">
@@ -104,7 +104,7 @@ Aplicação web responsiva e portfólio visual moderno.
 - Implementação de regras de negócio complexas no servidor
 - Versionamento de código com Git/GitHub em ambiente ágil e colaborativo
 
-*Freelancer Fiverr - Desenvolvedora Web - Wordpress ** *ATUAL*
+*Desenvolvedora Fiveer - Desenvolvedora Web - Wordpress ** *ATUAL*
 ---
 
 ## 🎓 Formação
